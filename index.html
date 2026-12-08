@@ -1465,6 +1465,10 @@ body.le-rp-live .bde-code-block:has(.le-rp-page) {
 <div id="le-preview-banner" style="background:#111;color:#fff;text-align:center;font:600 14px/1.4 Poppins,Arial,sans-serif;padding:8px 12px;position:relative;z-index:99999;">Design preview, not live</div>
 <style id="le-mock-css">
   .le-mock-headline { margin-top: 0 !important; margin-bottom: 26px; }
+  /* Round 2: smaller headline so it wraps to 2 lines max */
+  body.page-id-16624 h1.le-mock-headline { font-size: clamp(28px, 3.4vw, 48px); }
+  @media (max-width: 767px) { body.page-id-16624 h1.le-mock-headline { font-size: clamp(24px, 7.5vw, 28px); } }
+  .ah-hero .bde-div-16624-102 { width: 100%; } /* keep hero row at its round-1 width */
   .le-mock-form { width: 100%; text-align: left; }
   .ah-hero .bde-div-16624-102 { align-items: flex-start; }
   .ah-hero-visual { margin-top: 0; }
